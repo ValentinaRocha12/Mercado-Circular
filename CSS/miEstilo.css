@@ -1,0 +1,88 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f1f7f1;
+    color: #263b2b;
+    padding: 30px;
+}
+
+h1 {
+    text-align: center;
+    color: #247344;
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #247344;
+    margin: 25px 0 15px;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+form {
+    background: white;
+    max-width: 500px;
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #00000015;
+}
+
+label {
+    display: block;
+    margin: 12px 0 6px;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #cbd8cc;
+    border-radius: 7px;
+    margin-bottom: 10px;
+}
+
+button {
+    background-color: #27834c;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 7px;
+    cursor: pointer;
+    margin: 8px 5px 8px 0;
+}
+
+button:hover {
+    background-color: #185d35;
+}
+
+#listaAnuncios, #listaPendientes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+#listaAnuncios div, #listaPendientes div {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #00000012;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    form {
+        padding: 18px;
+    }
+}
